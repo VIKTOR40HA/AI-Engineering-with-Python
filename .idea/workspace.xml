@@ -3,7 +3,6 @@
   <component name="ChangeListManager">
     <list default="true" id="98b4b989-2094-4ee3-bd88-41187eee8eb5" name="Changes" comment="Commit!">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python Fundamentals/Excersices/regular_expressions/capture_the_numbers.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python Fundamentals/Excersices/regular_expressions/capture_the_numbers.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,6 +101,7 @@
     "Python.password_validator.executor": "Run",
     "Python.patterns.executor": "Run",
     "Python.pc_store.executor": "Run",
+    "Python.primary_diagonal.executor": "Run",
     "Python.print_part_of_the_ASCIIab_table.executor": "Run",
     "Python.reverse_strings.executor": "Run",
     "Python.rounding.executor": "Run",
@@ -117,9 +117,11 @@
     "Python.student_academy.executor": "Run",
     "Python.students.executor": "Run",
     "Python.substring.executor": "Run",
+    "Python.sum_matrix_elements.executor": "Run",
     "Python.sum_of_chars.executor": "Run",
     "Python.sum_seconds.executor": "Run",
     "Python.survival_of_the_biggest.executor": "Run",
+    "Python.symbol_in_matrix.executor": "Run",
     "Python.tennis_ranklist.executor": "Debug",
     "Python.the_angry_cat.executor": "Run",
     "Python.the_office.executor": "Run",
@@ -429,7 +431,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794644600983</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="Commit!">
+      <option name="closed" value="true" />
+      <created>1796224402687</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1796224402687</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
