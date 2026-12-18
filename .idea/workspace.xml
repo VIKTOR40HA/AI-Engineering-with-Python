@@ -111,12 +111,14 @@
     "Python.primary_diagonal.executor": "Run",
     "Python.print_part_of_the_ASCIIab_table.executor": "Run",
     "Python.rectangle.executor": "Run",
+    "Python.repeat_text.executor": "Run",
     "Python.reverse_strings.executor": "Run",
     "Python.rounding.executor": "Run",
     "Python.salary.executor": "Run",
     "Python.seize_the_fire.executor": "Debug",
     "Python.sequence_2k+1.executor": "Run",
     "Python.smallest_of_three_numbers.executor": "Run",
+    "Python.so_many_exceptions.executor": "Run",
     "Python.sorting_hat.executor": "Debug",
     "Python.sorting_names.executor": "Run",
     "Python.special_numbers.executor": "Run",
@@ -142,6 +144,7 @@
     "Python.triples_of_latin_letters.executor": "Run",
     "Python.unique_pin_codes.executor": "Run",
     "Python.vacation.executor": "Run",
+    "Python.value_cannot_be_negative.executor": "Run",
     "Python.walking.executor": "Run",
     "Python.weekend_or_working_day.executor": "Run",
     "Python.word_reverse.executor": "Run",
@@ -477,7 +480,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797114013215</updated>
     </task>
-    <option name="localTasksCounter" value="37" />
+    <task id="LOCAL-00037" summary="Commit!">
+      <option name="closed" value="true" />
+      <created>1797518787858</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1797518787858</updated>
+    </task>
+    <option name="localTasksCounter" value="38" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
